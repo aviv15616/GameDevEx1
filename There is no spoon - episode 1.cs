@@ -27,19 +27,15 @@ class Player
             {
                 if (grid[i][j] == '0')
                 {
-                    // print this node's coordinates
                     Console.Write($"{j} {i}");
 
-                    // find right neighbor
                     int l = j + 1;
                     while (l < width && grid[i][l] != '0')
                         l++;
                     if (l < width)
                         Console.Write($" {l} {i}");
                     else
-                        Console.Write(" -1 -1");
-
-                    // find bottom neighbor 
+                        Console.Write(" -1 -1"); 
                     int k = i + 1;
                     while (k < height && grid[k][j] != '0')
                         k++;
